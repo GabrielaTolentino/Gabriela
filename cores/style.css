@@ -1,0 +1,41 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Barrio&family=Funnel+Display:wght@300..800&family=Knewave&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yanone+Kaffeesatz:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Barrio&family=Funnel+Display:wght@300..800&family=Knewave&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yanone+Kaffeesatz:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Barrio&family=Funnel+Display:wght@300..800&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Knewave&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yanone+Kaffeesatz:wght@200..700&display=swap');
+
+h1 {
+  font-family: "Funnel Display", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  color: rgb(230, 193, 146);
+}
+
+h2{
+  font-family: "Funnel Display", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  color: rgb(230, 193, 146);
+}
+
+p{
+    font-family: "Funnel Display", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  text-align: justify;
+
+}
+
+body{
+    background-image: linear-gradient(#CFC9B0, #DBD1A4 ,#DBCAA4 ,#DEB8A0 ,#DBD8A4 ,#DBC89D);
+}
+
+main{
+    background-color: bisque;
+    width: 600px;
+    padding: 19px;
+    margin: auto;
+    border-radius: 10px;
+}
